@@ -1,8 +1,8 @@
-# South African Spam Email Classifier 🇿🇦
+# Spam Email Classifier 🇿🇦
 
 A machine learning-powered spam email classifier specifically trained on South African spam patterns. This project includes data preprocessing, model training, evaluation, and a REST API for real-time predictions.
 
-##  Project Overview
+## Project Overview
 
 This spam classifier uses Natural Language Processing (NLP) and Machine Learning to identify spam emails. The model is trained on a dataset of 100,000 South African emails containing local spam patterns such as:
 
@@ -14,7 +14,7 @@ This spam classifier uses Natural Language Processing (NLP) and Machine Learning
 - Male enhancement products
 - Lottery/prize scams
 
-##  Project Structure
+## Project Structure
 
 ```
 spam-classifier/
@@ -86,7 +86,7 @@ The classifier achieves:
 
 Detailed metrics are displayed after training.
 
-##  Usage
+## Usage
 
 ### Interactive Prediction
 
@@ -187,7 +187,7 @@ docker run -p 5000:5000 spam-classifier
 
 The API will be accessible at `http://localhost:5000`
 
-## 🧪 Running Tests
+##  Running Tests
 
 Execute the unit tests:
 
@@ -200,7 +200,7 @@ This will test:
 - Model prediction capabilities
 - API functionality
 
-##  Exploratory Data Analysis
+## Exploratory Data Analysis
 
 Open the Jupyter notebook to explore the dataset:
 
@@ -216,7 +216,7 @@ The notebook includes:
 - Word clouds
 - Pattern analysis (URLs, phone numbers, money amounts, etc.)
 
-## 🔧 Customization
+## Customization
 
 ### Adjusting Model Parameters
 
@@ -274,7 +274,7 @@ This project is provided for educational and research purposes.
 - Built with scikit-learn and Flask
 - Inspired by real-world spam detection challenges
 
-##  Support
+## Support
 
 For questions or issues:
 - Check the documentation in this README
@@ -283,4 +283,4 @@ For questions or issues:
 
 ---
 
-**Built for spam-free inboxes**
+**Built with  for spam-free inboxes**
