@@ -18,9 +18,6 @@ import string
 from pathlib import Path
 import logging
 
-import nltk
-from nltk.corpus import stopwords
-
 # Setup logging configuration for module-level diagnostics
 logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(message)s')
 logger = logging.getLogger(__name__)
@@ -45,6 +42,9 @@ class TextPreprocessor:
         This avoids failing when the code is first executed in a fresh
         environment.
         """
+        import nltk
+        from nltk.corpus import stopwords
+
         try:
             return set(stopwords.words('english'))
         except LookupError:
